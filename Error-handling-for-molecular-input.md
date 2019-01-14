@@ -6,9 +6,9 @@ Error handling is oriented to capture these errors, prevent program crashing and
 # Workflow
 The processing of an input SDFile in idata is summarized in the following workflow
 
-[FIG1]
+[FIG 1]
 
-[FIG2]
+[FIG 2]
 
 # General principles
 1. RDKit is used for SDFile handling. Compounds unable to produce a valid molecular object in RDKit are discarded from the beggining and do not count in the list of valid input structures. This principle is illustrated in the following code:

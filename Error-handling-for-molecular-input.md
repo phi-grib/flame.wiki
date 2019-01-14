@@ -6,9 +6,11 @@ Error handling is oriented to capture these errors, prevent program crashing and
 # Workflow
 The processing of an input SDFile in idata is summarized in the following workflow
 
-[FIG 1]
 
-[FIG 2]
+![Flowchart of idata (1/2)](https://github.com/phi-grib/flame/blob/master/images/flowchart-errors-1.png)
+
+![Flowchart of idata (2/2)](https://github.com/phi-grib/flame/blob/master/images/flowchart-errors-2.png)
+
 
 # General principles
 1. RDKit is used for SDFile handling. Compounds unable to produce a valid molecular object in RDKit are discarded from the beggining and do not count in the list of valid input structures. This principle is illustrated in the following code:

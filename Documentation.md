@@ -18,4 +18,19 @@ At this moment, there is available a YAML file with all documentation fields. In
 
 ### Information sources:
 
-* Parameters.YAML: Contains configuration information that is necessary for documentation of the model. 
+* Parameters.YAML: Contains configuration information that is necessary for documentation of the model.
+* results.pkl: Contains information resulting from model pre-processing of data and model performance.
+* user: Information that the user should fill by hand (e.g., detailed information of the endpoint, justification of model applicability etc (Basically level 3 information and some level 1 fields)
+
+## Class documentation.py
+
+This class will load into documentation.YAML all the fields that can be automatically assigned after model building and manage the different types of output documents to generate as well.
+
+Documents to be generated:
+
+- Spreadsheet template: Template defined to document models in a machine-readable format.
+- Markdown draft: Template defined to document models in QMRF format.
+
+Created documents will be stored in model folder. 
+
+

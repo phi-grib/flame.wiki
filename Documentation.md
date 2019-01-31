@@ -33,8 +33,8 @@ Model information:
   - Markdown draft: Template defined to document models in QMRF format.
 
 Prediction report:
-  - Report on the application of the model to query compounds (QPRF like template). This QPRF will can be generated using the last set of compounds predicted by a model. This implies the serialization of some information just after the prediction (i.e., date, molecules, etcétera). 
+  - Report on the application of the model to query compounds (QPRF like template). This QPRF is generated using the last set of compounds predicted by a model. This implies the serialization of some information just after the prediction (i.e., date, molecules, etcétera). 
 
-Created documents will be stored in model folder. 
+Created documents are stored in model folder. 
 
 

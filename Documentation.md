@@ -28,8 +28,12 @@ This class will load into documentation.YAML all the fields that can be automati
 
 Documents to be generated:
 
-- Spreadsheet template: Template defined to document models in a machine-readable format.
-- Markdown draft: Template defined to document models in QMRF format.
+Model information:
+  - Spreadsheet template: Template defined to document models in a machine-readable format.
+  - Markdown draft: Template defined to document models in QMRF format.
+
+Prediction report:
+  - Report on the application of the model to query compounds (QPRF like template). This QPRF will can be generated using the last set of compounds predicted by a model. This implies the serialization of some information just after the prediction (i.e., date, molecules, etcétera). 
 
 Created documents will be stored in model folder. 
 

@@ -16,15 +16,22 @@ Currently, three levels of documentation are considered according to the final u
 
 At this moment, there is available a YAML file with all documentation fields. Includes meta-information and a empty field witch is filled (partially) during model building.
 
-### Information sources:
+### Information sources
 
-* Parameters.YAML: Contains configuration information that is necessary for documentation of the model.
-* results.pkl: Contains information resulting from model pre-processing of data and model performance.
-* user: Information that the user should fill by hand (e.g., detailed information of the endpoint, justification of model applicability etc (Basically level 3 information and some level 1 fields)
+1. _parameters.yaml_: Contains configuration information that is necessary for documentation of the model.
+2. _results.pkl_: Contains information resulting from model pre-processing of data and model performance.
+3. user: Information that the user should fill by hand (e.g., detailed information of the endpoint, justification of model applicability etc (Basically level 3 information and some level 1 fields)
 
-## Class documentation.py
+Documentation will be generated automatically every time a model is built (QMRF like) or used for prediction (QPRF like), using the sources 1 and 2 from the list above. 
 
-This class will load into documentation.YAML all the fields that can be automatically assigned after model building and manage the different types of output documents to generate as well.
+For this documentation to be complete, the user needs to provide additional information, which will be appended to previos one and stored in the model folder, using a command like the following:
+
+`flame -c manage -a document -f template.txt`
+
+
+## Class _documentation.py_
+
+This class will load into _documentation.yaml_ all the fields that can be automatically assigned after model building and manage the different types of output documents to generate as well.
 
 Documents to be generated:
 
@@ -33,8 +40,8 @@ Model information:
   - Markdown draft: Template defined to document models in QMRF format.
 
 Prediction report:
-  - Report on the application of the model to query compounds (QPRF like template). This QPRF is generated using the last set of compounds predicted by a model. This implies the serialization of some information just after the prediction (i.e., date, molecules, etcétera). 
+  - Report on the application of the model to query compounds (QPRF like template). This QPRF is generated using the last set of compounds predicted by a model. This implies the serialization of some information just after the prediction (i.e., date, molecules, etc.). 
 
-Created documents are stored in model folder. 
+All documents generated are stored in the model folder and can be acessed using manage comand 
 
 

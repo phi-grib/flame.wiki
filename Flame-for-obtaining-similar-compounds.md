@@ -18,15 +18,15 @@ Then, the input file will be copied to the model folder, descriptors will be com
 
 During the equivalent of predicton (search), Flame will receive a single compound a reference to a target chemical space and an optional parameter file. 
 
-flame -c search -s MYDATABASE -f MYQUERY.sdf -p search.txt
+`flame -c search -s MYDATABASE -f MYQUERY.sdf -p search.txt`
 
 Then it will carry out a similarity search using the same descriptors used for the database building and the optional parameters (number of similar compounds to retrieve and similarity metrics). The output will be a collection of the n most similar compounds in the target chemical space, each one with a similarity scoring.
 
 # Coding
 
 1. sbuild.py: new workflow for database building: idata -> slearn -> odata
-2. search.py: new workflow for similarity search: idata -> similar -> odata
-3. slearn.py: code for generating the persistent, pre-computed version of the database
+2. search.py: new workflow for similarity search: idata -> sapply -> odata
+3. slearn.py: code for generating the persistent, pre-computed version of the chemical space
 4. sapply.py: code for selecting the n most similar compounds to the input 
 
 # Terminology

@@ -33,5 +33,6 @@ Then it will carry out a similarity search using the same descriptors used for t
 
 * -e to -s
 * build to sbuild
+* learn to slearn
 * predict to search
 * apply to sapply

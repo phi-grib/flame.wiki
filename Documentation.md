@@ -4,6 +4,24 @@
 
 Documentation of models aims to make persistent in an organized way all relevant information resulting from model development.
 
+## Documentation in flame
+
+Flame will support model documentation in the following ways:
+
+1. Defining a documentation class with all the required information
+2. Populating automatically the documentation class fields that describe methodological aspects, either defined as modeling parameters, or quality analysis results
+3. Supporting the input of user-defined documentation class fields, like the description of the endpoint, the name and address of the modeling engineer, etc.
+4. Generating diverse model documentation formats (e.g. QMRF) as PDF or other exportable/editable text formats
+5. Providing API access to the documentation  
+
+Key features:
+
+* Model documentation will be stored within the model folder of each version, making it exportable
+* Only end-user input will be stored as a YAML file. All the rest of the information will be retrieved on the fly from respective classes (parameters/results) uppon request, to guarantee full consistency
+* End-user input and report generation will be supported by manage commands, as well as from API calls 
+* Model ID will not be automatically generated. Uniqueness in a certain domain (project, company, etc.) is a responability of the end-user
+
+
 ## Type of information
 
 Currently, three levels of documentation are considered according to the final user of the model.
@@ -11,10 +29,6 @@ Currently, three levels of documentation are considered according to the final u
 1. Level 1: Basic information (Date, endpoint, contact details, short description)
 2. Level 2: Contains details on model building (descriptors, parameters, applicability domain technique etc). Intended to facilitate reproducibility among modelers.
 3. Level 3: Intended for regulators. Contains extended information of the model as well as justification of its use.
-
-## Documentation in flame
-
-At this moment, there is available a YAML file with all documentation fields. Includes meta-information and a empty field witch is filled (partially) during model building.
 
 ### Information sources
 
@@ -45,3 +59,4 @@ Prediction report:
 All documents generated are stored in the model folder and can be acessed using manage comand 
 
 
+[under development]

@@ -40,9 +40,11 @@ Then it will carry out a similarity search using the same descriptors used for t
 
 # example of delta file
 
-> similarity_metric : Tanimoto
-> similarity_cutoff_distance : 0.1 
-> similarity_cutoff_num : 20
+`similarity_metric : Tanimoto`
+
+`similarity_cutoff_distance : 0.1`
+
+`similarity_cutoff_num : 20`
 
 similarity_metric options are `Tanimoto` and `Euclidean` for now. Tanimoto will work only for fingerprints and Euclidean for quantitative molecular descriptors
 

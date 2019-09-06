@@ -36,3 +36,14 @@ Then it will carry out a similarity search using the same descriptors used for t
 * learn to slearn
 * predict to search
 * apply to sapply
+
+
+# example of delta file
+
+> similarity_metric : Tanimoto
+> similarity_cutoff_distance : 0.1 
+> similarity_cutoff_num : 20
+
+similarity_metric options are `Tanimoto` and `Euclidean` for now. Tanimoto will work only for fingerprints and Euclidean for quantitative molecular descriptors
+
+Any parameter left empty will not operate limiting the results, even if for development purposes the maximum number of results is limited 

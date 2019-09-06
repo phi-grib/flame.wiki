@@ -25,4 +25,8 @@ The input variables (prediction produced by the lower level models) will be cons
 2. median (for quantitative variables)
 3. majority voting (for qualitative variables)
 
-When the lower levels provide also confidence information, this will be used by these methods to produce weigthed means, weigthed medians, for quantitative variables. In the case of majority voting, the number of models producing the assignment to class 0 (negative) or class 1 (negative) will be taken into account for generating an aggregated assignment
+This is obtained defining in the `modeling` parameters the values `mean`, `median` and `majority` respectively
+
+When the lower levels provide also confidence information, this will be used by these methods to produce weigthed means, weigthed medians, for quantitative variables. In the case of majority voting, the number of models producing the assignment to class 0 (negative) or class 1 (negative) will be taken into account for generating an aggregated assignment.
+
+_This feature is under development and testing and the values obtained must not be used for production_

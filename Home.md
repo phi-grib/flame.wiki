@@ -32,7 +32,11 @@ GUI for model management
 
 * Models can call other modules at the input normalization step.
 
-* GUI (web based) for model building, with integrated visualization tools
+* GUI (web based) for model building, with integrated visualization tools. Model documentation is available to download in human readable
+YAML format. Upload function allows to update this documentation (from YAML or JSON). 
+
+*GUI (web based) for model building now allows to download model parameters and upload them to build a new model without modifying the original model
+parameters. Upload function allows to update the GUI parameters from a YAML file in build window.
 
 * GUI (web based) for prediction, accessible from outside of the production environment
 

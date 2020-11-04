@@ -35,11 +35,6 @@ GUI for model management
 * GUI (web based) for model building, with integrated visualization tools. Model documentation is available to download in human readable
 YAML format. Upload function allows to update this documentation (from YAML or JSON). 
 
-*GUI (web based) for model building now allows to download model parameters and upload them to build a new model without modifying the original model
-parameters. Upload function allows to update the GUI parameters from a YAML file in build window.
-
-* GUI (web based) for prediction, accessible from outside of the production environment
-
 * Power users can make use of the classes from Jupiter notebooks or other prototyping tools. This can replace the model building GUI at the initial stages.
 
 * Parallel processing by series splitting and multithreading.
@@ -53,6 +48,11 @@ parameters. Upload function allows to update the GUI parameters from a YAML file
 * However, every model will be assigned a reasonable obsolescence deadline, beyond which, no support will be provided.
 
 * Each step of the building workflow must produce persistent output (serialized file) stamped with with a hashed tag of the settings. This would allow to restart the workflow without doing unnecessary computations.
+
+* GUI (web based) for model building now allows to download model parameters and upload them to build a new model without modifying the original model
+parameters. Upload function allows to update the GUI parameters from a YAML file in build window.
+
+* GUI (web based) for prediction, accessible from outside of the production environment
 
 ## Workplan
 * Detailed description of first prototype and target version
